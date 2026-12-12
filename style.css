@@ -1,0 +1,377 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #1F2937;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #172B4D;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #DCE6F1;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Cards */
+.card {
+    background-color: #FFFFFF;
+    padding: 22px;
+    margin-bottom: 25px;
+    border: 1px solid #E5EAF0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: #172B4D;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+/* Input fields */
+input {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    background-color: #FFFFFF;
+}
+
+input:focus {
+    border-color: #35618A;
+    box-shadow: 0 0 0 2px rgba(53, 97, 138, 0.12);
+}
+
+/* General buttons */
+button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 4px 3px 4px 0;
+    transition: background-color 0.2s ease;
+}
+
+/* Add Scene and Add Cast */
+#addSceneBtn,
+#addCastBtn {
+    background-color: #172B4D;
+}
+
+#addSceneBtn:hover,
+#addCastBtn:hover {
+    background-color: #263F66;
+}
+
+/* Edit button */
+.entry button:first-of-type {
+    background-color: #2563EB;
+}
+
+.entry button:first-of-type:hover {
+    background-color: #1D4ED8;
+}
+
+/* Delete button */
+.entry button:last-child {
+    background-color: #DC2626;
+}
+
+.entry button:last-child:hover {
+    background-color: #B91C1C;
+}
+
+/* Generate button */
+#generateBtn {
+    background-color: #172B4D;
+    margin-top: 15px;
+}
+
+#generateBtn:hover {
+    background-color: #263F66;
+}
+
+/* Scene and Cast entries */
+.entry {
+    background-color: #F8FAFC;
+    border: 1px solid #E5EAF0;
+    padding: 13px;
+    margin-top: 10px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.entry p {
+    margin: 3px 0;
+}
+
+/* Keep Edit and Delete together on right */
+.entry button:first-of-type {
+    margin-left: auto;
+}
+
+/* Inline editing */
+.edit-fields {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.edit-fields label {
+    font-weight: bold;
+    color: #172B4D;
+}
+
+.edit-fields input {
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.edit-fields .save-edit-btn {
+    background-color: #15803D;
+}
+
+.edit-fields .save-edit-btn:hover {
+    background-color: #166534;
+}
+
+.edit-fields .cancel-edit-btn {
+    background-color: #64748B;
+}
+
+.edit-fields .cancel-edit-btn:hover {
+    background-color: #475569;
+}
+
+/* Final Call Sheet */
+#callSheetOutput {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+}
+
+.call-sheet-document {
+    background-color: #FFFFFF;
+    border: 1px solid #E5EAF0;
+    border-top: 4px solid #172B4D;
+    border-radius: 7px;
+    padding: 22px;
+}
+
+.call-sheet-document h2 {
+    color: #172B4D;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.call-sheet-document h3 {
+    color: #172B4D;
+    margin: 20px 0 12px;
+}
+
+.call-sheet-document p {
+    margin: 8px 0;
+}
+
+.call-sheet-document hr {
+    border: none;
+    border-top: 1px solid #E5EAF0;
+    margin: 18px 0;
+}
+
+/* Production schedule columns */
+.schedule-heading,
+.schedule-row {
+    display: grid;
+    grid-template-columns: 100px 100px minmax(0, 1fr);
+    gap: 12px;
+    padding: 13px;
+    align-items: start;
+}
+
+.schedule-heading {
+    background-color: #172B4D;
+    color: #FFFFFF;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.schedule-row {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E5EAF0;
+}
+
+.schedule-row strong {
+    color: #172B4D;
+}
+
+/* Print Call Sheet button */
+#callSheetOutput > button {
+    background-color: #172B4D;
+    color: #FFFFFF;
+    padding: 12px 22px;
+    font-weight: bold;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+#callSheetOutput > button:hover {
+    background-color: #263F66;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748B;
+    font-size: 13px;
+}
+
+/* Mobile responsive design */
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .card {
+        padding: 16px;
+        margin-bottom: 18px;
+    }
+
+    .card h2 {
+        font-size: 19px;
+    }
+
+    header {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    input {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .entry {
+        flex-direction: row;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .entry button:first-of-type {
+        margin-left: auto;
+    }
+
+    .entry button {
+        padding: 9px 13px;
+    }
+
+    #callSheetOutput {
+        padding: 10px;
+    }
+
+    .call-sheet-document {
+        padding: 12px;
+    }
+
+    .call-sheet-document h2 {
+        font-size: 19px;
+    }
+
+    .schedule-heading,
+    .schedule-row {
+        grid-template-columns: 65px 65px minmax(0, 1fr);
+        gap: 6px;
+        padding: 9px 5px;
+        font-size: 12px;
+    }
+}
+
+/* Print and PDF layout */
+@media print {
+
+    @page {
+        size: A4;
+        margin: 15mm;
+    }
+
+    body * {
+        visibility: hidden;
+    }
+
+    #callSheetOutput,
+    #callSheetOutput * {
+        visibility: visible;
+    }
+
+    #callSheetOutput {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    #callSheetOutput > button {
+        display: none;
+    }
+
+    .call-sheet-document {
+        border: none;
+        padding: 0;
+    }
+
+    .schedule-heading {
+        background-color: #172B4D !important;
+        color: white !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .schedule-row {
+        break-inside: avoid;
+    }
+}

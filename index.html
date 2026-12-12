@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CallSheet - Film Production</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">CALL<span>SHEET</span></div>
+        <p>Film Production Management</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h1>Create Your Call Sheet</h1>
+            <p>Organize your shoot day, scenes and cast in one place.</p>
+        </section>
+
+        <!-- SHOOT DETAILS -->
+        <section class="card">
+            <h2>01. Shoot Details</h2>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Shoot Date</label>
+                    <input type="date" id="shootDate">
+                </div>
+
+                <div class="form-group">
+                    <label>Location</label>
+                    <input type="text" id="location"
+                        placeholder="Enter shooting location">
+                </div>
+
+                <div class="form-group">
+                    <label>General Call Time</label>
+                    <input type="time" id="generalTime">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SCENES -->
+        <section class="card">
+            <h2>02. Add Scenes</h2>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Scene Number</label>
+                    <input type="text" id="sceneNumber"
+                        placeholder="e.g. 01">
+                </div>
+
+                <div class="form-group">
+                    <label>Scene Description</label>
+                    <input type="text" id="sceneDescription"
+                        placeholder="Describe the scene">
+                </div>
+
+                <div class="form-group">
+                    <label>Scene Time</label>
+                    <input type="time" id="sceneTime">
+                </div>
+
+            </div>
+
+            <button type="button" id="addSceneBtn">+ Add Scene</button>
+
+            <div id="sceneList"></div>
+        </section>
+
+        <!-- CAST -->
+        <section class="card">
+            <h2>03. Add Cast</h2>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Actor Name</label>
+                    <input type="text" id="actorName"
+                        placeholder="Enter actor name">
+                </div>
+
+                <div class="form-group">
+                    <label>Character</label>
+                    <input type="text" id="characterName"
+                        placeholder="Character name">
+                </div>
+
+                <div class="form-group">
+                    <label>Call Time</label>
+                    <input type="time" id="castTime">
+                </div>
+
+            </div>
+
+            <button type="button" id="addCastBtn">+ Add Cast</button>
+
+            <div id="castList"></div>
+        </section>
+
+        <!-- FINAL CALL SHEET -->
+        <section class="card preview-card">
+            <h2>04. Final Call Sheet</h2>
+
+            <button type="button" id="generateBtn">
+                Generate Call Sheet
+            </button>
+
+            <div id="callSheetOutput"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CallSheet | Film Production Management</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
